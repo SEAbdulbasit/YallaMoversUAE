@@ -5,44 +5,63 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Electrical repairs in Dubai | Yalla Move</title>
   <meta name="description" content="Need help with a light fitting, switch or socket at home? Tell us what needs attention and which Dubai neighbourhood you’re in.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Electrical repairs in Dubai | Yalla Move">
+  <meta property="og:description" content="Get help with faulty switches, loose sockets and light fittings in your Dubai home. Share the room and the fitting so the team can plan the visit.">
+  <meta property="og:url" content="https://yalla-move-uae.pages.dev/electrical/">
+  <meta property="og:image" content="https://yalla-move-uae.pages.dev/assets/electrical-service.webp">
+  <meta property="og:image:alt" content="Electrician inspecting a distribution board in a Dubai apartment">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://yalla-move-uae.pages.dev/electrical/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/service.css">
   <link rel="stylesheet" href="/whatsapp.css">
+  <link rel="stylesheet" href="/site.css">
+  <script src="/navigation.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header>
-    <a class="brand" href="/" aria-label="Yalla Move home"><img src="/favicon.svg" alt="" width="38" height="38"><span>YALLA <b>MOVE</b><small>MOVERS &amp; MAINTENANCE</small></span></a>
-    <nav aria-label="Services"><a href="/transport/">Transport</a><a href="/electrical/" aria-current="page">Electrical</a><a href="/plumbing/">Plumbing</a></nav>
-    <a class="header-contact" href="https://wa.me/971526585223?text=Hi%20Yalla%20Move%2C%20I%E2%80%99d%20like%20an%20electrical%20repair%20quote%20in%20Dubai.%20Area%3A%20__.%20Fitting%20or%20issue%3A%20__.%20Preferred%20time%3A%20__.">Get a quote</a>
+  <header class="site-header">
+    <a class="site-brand" href="/" aria-label="Yalla Move home"><img src="/favicon.svg" width="42" height="42" alt=""><span>YALLA <b>MOVE</b><small>Movers &amp; Maintenance</small></span></a>
+    <button class="site-menu" type="button" hidden aria-expanded="false" aria-controls="site-nav">Menu <i aria-hidden="true"></i></button>
+    <nav id="site-nav" aria-label="Main navigation"><a href="/transport/">Transport</a><a aria-current="page" href="/electrical/">Electrical</a><a href="/plumbing/">Plumbing</a><a class="site-quote" href="/?service=Electrical#quote">Get a quote</a></nav>
   </header>
-  <main id="main">
-    <section class="hero">
+  <main id="main" class="service-page service-electrical">
+    <section class="hero" aria-labelledby="service-title">
       <div class="copy">
-        <h1>Electrical repairs <em>in Dubai.</em></h1>
-        <p>Need help with a light fitting, switch or socket at home? Tell us what needs attention and which Dubai neighbourhood you’re in.</p>
+        <h1 id="service-title">Electrical repairs <em>in Dubai.</em></h1>
+        <p>Get help with faulty switches, loose sockets and light fittings in your Dubai home. Share the room and the fitting so the team can plan the visit.</p>
         <div class="actions">
-          <a class="button" href="https://wa.me/971526585223?text=Hi%20Yalla%20Move%2C%20I%E2%80%99d%20like%20an%20electrical%20repair%20quote%20in%20Dubai.%20Area%3A%20__.%20Fitting%20or%20issue%3A%20__.%20Preferred%20time%3A%20__.">Get a WhatsApp quote</a>
-          <a class="button secondary" href="tel:+971526585223">Call our team</a>
+          <a class="button" href="/?service=Electrical#quote">Get an electrical quote</a>
+          <a class="secondary" href="tel:+971526585223">Call our team</a>
         </div>
       </div>
-      <img class="hero-photo" width="1672" height="941" fetchpriority="high" src="/assets/electrical-service.webp" alt="Electrician working on an indoor electrical installation">
+      <img class="hero-photo" width="1672" height="941" fetchpriority="high" srcset="/assets/electrical-service-480.webp 480w, /assets/electrical-service-960.webp 960w, /assets/electrical-service.webp 1672w" sizes="(max-width: 720px) 91vw, 50vw" src="/assets/electrical-service.webp" alt="Electrician inspecting a distribution board in a Dubai apartment">
     </section>
     <section class="jobs" aria-labelledby="jobs-title">
-      <h2 id="jobs-title">Electrical services</h2>
+      <h2 id="jobs-title">Which fitting needs attention?</h2>
       <ul>
-        <li><h3>Switches &amp; sockets</h3><p>Ask about a loose socket, a faulty light switch or a replacement fitting.</p></li>
-        <li><h3>Lights &amp; fixtures</h3><p>Enquire about replacing an existing light fitting or checking one that has stopped working.</p></li>
-        <li><h3>Home maintenance</h3><p>Share your list of small electrical jobs so the team can discuss them before a visit.</p></li>
+        <li><h3>Switches &amp; sockets</h3><p>A switch that no longer operates a light, a loose socket or a faceplate that needs replacing.</p></li>
+        <li><h3>Lights &amp; fixtures</h3><p>An existing ceiling or wall light that needs replacing, or a fitting that has stopped working.</p></li>
+        <li><h3>Several small repairs</h3><p>Group the fittings by room and list how many need attention so the team can discuss them in one enquiry.</p></li>
       </ul>
     </section>
-    <section class="quote">
-      <div><h2>Tell us about the fitting</h2><p>Tell us your area, the fitting or room affected and when you’re available. We’ll discuss the job and confirm availability with you.</p></div>
-      <a class="button" href="https://wa.me/971526585223?text=Hi%20Yalla%20Move%2C%20I%E2%80%99d%20like%20an%20electrical%20repair%20quote%20in%20Dubai.%20Area%3A%20__.%20Fitting%20or%20issue%3A%20__.%20Preferred%20time%3A%20__.">Message us on WhatsApp</a>
+    <section class="quote" aria-labelledby="prepare-title">
+      <div>
+        <h2 id="prepare-title">Before your visit</h2>
+        <p>Include these details when you request a quote.</p>
+      </div>
+      <div class="prepare">
+        <ul>
+          <li>Your Dubai area and preferred time</li>
+          <li>The room and fitting affected</li>
+          <li>Whether you already have a replacement</li>
+        </ul>
+        <a class="button" href="/?service=Electrical#quote">Get an electrical quote</a>
+      </div>
     </section>
   </main>
-  <footer><a class="footer-brand" href="/"><img src="/favicon.svg" width="30" height="30" alt="">Yalla Movers &amp; Maintenance</a><a href="tel:+971526585223">+971 52 658 5223</a></footer>
+  <footer class="site-footer"><a class="site-brand" href="/" aria-label="Yalla Move home"><img src="/favicon.svg" width="42" height="42" alt=""><span>YALLA <b>MOVE</b><small>Movers &amp; Maintenance</small></span></a><a href="tel:+971526585223">+971 52 658 5223</a><small>Dubai, United Arab Emirates</small></footer>
   <a class="whatsapp-float" href="https://wa.me/971526585223?text=Hi%20Yalla%20Move%2C%20I%E2%80%99d%20like%20an%20electrical%20repair%20quote%20in%20Dubai.%20Area%3A%20__.%20Fitting%20or%20issue%3A%20__.%20Preferred%20time%3A%20__." aria-label="Chat with Yalla Move on WhatsApp">
     <img src="/assets/whatsapp.svg" alt="" width="26" height="26"><span>WhatsApp</span>
   </a>

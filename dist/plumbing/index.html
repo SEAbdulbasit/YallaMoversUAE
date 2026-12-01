@@ -5,44 +5,63 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Plumbing repairs in Dubai | Yalla Move</title>
   <meta name="description" content="Get help with a dripping tap, a leaking sink or a bathroom fitting. Send your area and a short description to ask about a visit.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Plumbing repairs in Dubai | Yalla Move">
+  <meta property="og:description" content="Arrange a visit for a dripping tap, a leak under the sink or a shower fitting that needs attention in your Dubai home.">
+  <meta property="og:url" content="https://yalla-move-uae.pages.dev/plumbing/">
+  <meta property="og:image" content="https://yalla-move-uae.pages.dev/assets/plumbing-service.webp">
+  <meta property="og:image:alt" content="Plumber inspecting a drain connection under a kitchen sink">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://yalla-move-uae.pages.dev/plumbing/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/service.css">
   <link rel="stylesheet" href="/whatsapp.css">
+  <link rel="stylesheet" href="/site.css">
+  <script src="/navigation.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header>
-    <a class="brand" href="/" aria-label="Yalla Move home"><img src="/favicon.svg" alt="" width="38" height="38"><span>YALLA <b>MOVE</b><small>MOVERS &amp; MAINTENANCE</small></span></a>
-    <nav aria-label="Services"><a href="/transport/">Transport</a><a href="/electrical/">Electrical</a><a href="/plumbing/" aria-current="page">Plumbing</a></nav>
-    <a class="header-contact" href="https://wa.me/971526585223?text=Hi%20Yalla%20Move%2C%20I%E2%80%99d%20like%20a%20plumbing%20quote%20in%20Dubai.%20Area%3A%20__.%20Leak%20or%20fitting%3A%20__.%20Preferred%20time%3A%20__.">Get a quote</a>
+  <header class="site-header">
+    <a class="site-brand" href="/" aria-label="Yalla Move home"><img src="/favicon.svg" width="42" height="42" alt=""><span>YALLA <b>MOVE</b><small>Movers &amp; Maintenance</small></span></a>
+    <button class="site-menu" type="button" hidden aria-expanded="false" aria-controls="site-nav">Menu <i aria-hidden="true"></i></button>
+    <nav id="site-nav" aria-label="Main navigation"><a href="/transport/">Transport</a><a href="/electrical/">Electrical</a><a aria-current="page" href="/plumbing/">Plumbing</a><a class="site-quote" href="/?service=Plumbing#quote">Get a quote</a></nav>
   </header>
-  <main id="main">
-    <section class="hero">
+  <main id="main" class="service-page service-plumbing">
+    <section class="hero" aria-labelledby="service-title">
       <div class="copy">
-        <h1>Plumbing repairs <em>in Dubai.</em></h1>
-        <p>Get help with a dripping tap, a leaking sink or a bathroom fitting. Send your area and a short description to ask about a visit.</p>
+        <h1 id="service-title">Plumbing repairs <em>in Dubai.</em></h1>
+        <p>Arrange a visit for a dripping tap, a leak under the sink or a shower fitting that needs attention in your Dubai home.</p>
         <div class="actions">
-          <a class="button" href="https://wa.me/971526585223?text=Hi%20Yalla%20Move%2C%20I%E2%80%99d%20like%20a%20plumbing%20quote%20in%20Dubai.%20Area%3A%20__.%20Leak%20or%20fitting%3A%20__.%20Preferred%20time%3A%20__.">Get a WhatsApp quote</a>
-          <a class="button secondary" href="tel:+971526585223">Call our team</a>
+          <a class="button" href="/?service=Plumbing#quote">Get a plumbing quote</a>
+          <a class="secondary" href="tel:+971526585223">Call our team</a>
         </div>
       </div>
-      <img class="hero-photo" width="1672" height="941" fetchpriority="high" src="/assets/plumbing-service.webp" alt="Plumber checking a plumbing connection beneath a sink">
+      <img class="hero-photo" width="1672" height="941" fetchpriority="high" srcset="/assets/plumbing-service-480.webp 480w, /assets/plumbing-service-960.webp 960w, /assets/plumbing-service.webp 1672w" sizes="(max-width: 720px) 91vw, 50vw" src="/assets/plumbing-service.webp" alt="Plumber inspecting a drain connection under a kitchen sink">
     </section>
     <section class="jobs" aria-labelledby="jobs-title">
-      <h2 id="jobs-title">Plumbing services</h2>
+      <h2 id="jobs-title">Where is the leak?</h2>
       <ul>
-        <li><h3>Leaking taps</h3><p>Ask the team about a kitchen or bathroom tap that drips or leaks around the base.</p></li>
-        <li><h3>Under-sink leaks</h3><p>Tell us where water is collecting so we can discuss the repair.</p></li>
-        <li><h3>Bathroom fittings</h3><p>Enquire about a leaking shower fitting, hose or connection.</p></li>
+        <li><h3>Kitchen &amp; basin taps</h3><p>Water dripping from the spout or gathering around the base of a kitchen or bathroom tap.</p></li>
+        <li><h3>Under the sink</h3><p>Water collecting in the cupboard beneath a sink or around a visible pipe connection.</p></li>
+        <li><h3>Shower fittings</h3><p>A leaking hose, shower head or connection that needs checking or replacing.</p></li>
       </ul>
     </section>
-    <section class="quote">
-      <div><h2>Tell us about the leak</h2><p>Include your area, where you noticed the leak and your preferred time. A photo of the affected fitting can help the team understand the job.</p></div>
-      <a class="button" href="https://wa.me/971526585223?text=Hi%20Yalla%20Move%2C%20I%E2%80%99d%20like%20a%20plumbing%20quote%20in%20Dubai.%20Area%3A%20__.%20Leak%20or%20fitting%3A%20__.%20Preferred%20time%3A%20__.">Message us on WhatsApp</a>
+    <section class="quote" aria-labelledby="prepare-title">
+      <div>
+        <h2 id="prepare-title">Before your visit</h2>
+        <p>Include these details when you request a quote.</p>
+      </div>
+      <div class="prepare">
+        <ul>
+          <li>Your Dubai area and preferred time</li>
+          <li>Where you first noticed the water</li>
+          <li>A photo of the affected fitting, if available</li>
+        </ul>
+        <a class="button" href="/?service=Plumbing#quote">Get a plumbing quote</a>
+      </div>
     </section>
   </main>
-  <footer><a class="footer-brand" href="/"><img src="/favicon.svg" width="30" height="30" alt="">Yalla Movers &amp; Maintenance</a><a href="tel:+971526585223">+971 52 658 5223</a></footer>
+  <footer class="site-footer"><a class="site-brand" href="/" aria-label="Yalla Move home"><img src="/favicon.svg" width="42" height="42" alt=""><span>YALLA <b>MOVE</b><small>Movers &amp; Maintenance</small></span></a><a href="tel:+971526585223">+971 52 658 5223</a><small>Dubai, United Arab Emirates</small></footer>
   <a class="whatsapp-float" href="https://wa.me/971526585223?text=Hi%20Yalla%20Move%2C%20I%E2%80%99d%20like%20a%20plumbing%20quote%20in%20Dubai.%20Area%3A%20__.%20Leak%20or%20fitting%3A%20__.%20Preferred%20time%3A%20__." aria-label="Chat with Yalla Move on WhatsApp">
     <img src="/assets/whatsapp.svg" alt="" width="26" height="26"><span>WhatsApp</span>
   </a>
