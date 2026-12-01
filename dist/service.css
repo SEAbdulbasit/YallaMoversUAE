@@ -88,3 +88,26 @@ a:focus-visible { outline: 3px solid #2783b9; outline-offset: 4px; }
 .service-page .jobs a, .service-page .fleet-link { text-underline-offset: .22em; text-decoration-thickness: 1px; }
 .service-page .jobs a:hover, .service-page .fleet-link:hover { text-decoration-thickness: 2px; }
 .service-page .fleet-link { display: inline-flex; align-items: center; gap: .6rem; min-height: 44px; margin-top: 1rem; font-weight: 700; }
+
+.service-events .hero { grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); }
+.service-events .event-brief {
+  align-self: stretch;
+  background: #f2e6cf;
+  color: var(--navy);
+  padding: clamp(2rem, 4.5vw, 4.8rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.service-events .event-brief h2 { font: italic 400 clamp(2rem, 3.3vw, 3.35rem)/1.1 Baskerville, Georgia, serif; letter-spacing: -.04em; }
+.event-brief dl { margin: 1.4rem 0 0; }
+.event-brief dt { padding-top: .8rem; border-top: 1px solid #b8ad98; font-weight: 700; }
+.event-brief dd { margin: .12rem 0 .8rem; color: #455361; }
+.event-brief dd:last-child { margin-bottom: 0; }
+@media (max-width: 48rem) {
+  .service-events .hero { grid-template-columns: 1fr; }
+  .service-events .event-brief { padding: 1.75rem 1.35rem; }
+}
+@media (max-width: 24rem) {
+  .service-events .hero h1 { font-size: clamp(2.1rem, 10vw, 2.65rem); }
+}
