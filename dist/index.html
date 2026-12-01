@@ -86,12 +86,24 @@
                 <option>Office / commercial move</option>
               </optgroup>
               <optgroup label="Maintenance"><option>Electrical</option><option>Plumbing</option></optgroup>
-              <option>Event arrangements</option>
+              <optgroup label="Events">
+                <option>Event arrangements</option>
+                <option value="Event crew">Event crew for setup or dismantling</option>
+              </optgroup>
             </select>
           </label>
           <div class="fields">
             <label><span id="areaLabel">Service area (optional)</span><input name="area" placeholder="e.g. Dubai Marina"></label>
             <label id="destination" hidden>Drop-off area (optional)<input name="to" placeholder="e.g. JVC" disabled></label>
+          </div>
+          <div class="fields" id="crewFields" hidden>
+            <label>Crew needed for<select name="crewShift" disabled required>
+              <option value="" selected disabled>Choose a shift</option>
+              <option>Setup only</option>
+              <option>Dismantling only</option>
+              <option>Setup and dismantling</option>
+            </select></label>
+            <label>Crew size (optional)<input type="number" name="crewSize" min="1" step="1" inputmode="numeric" placeholder="Number of people" disabled></label>
           </div>
           <label>Job details (optional)<textarea name="details" rows="3" placeholder="What needs doing, and when?"></textarea></label>
           <button class="button" type="submit">Continue to WhatsApp</button>

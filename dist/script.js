@@ -11,11 +11,12 @@ const jobPrompts = {
   'Office / commercial move': 'What furniture or equipment is moving, and when?',
   'Electrical': 'Which light, socket or fitting needs attention?',
   'Plumbing': 'Which tap, pipe or fitting needs attention?',
+  'Event crew': 'Which dates and times do you need the crew, and what tasks should they cover?',
   'Event arrangements': 'When is the event, how many guests are coming, and what help do you need?'
 };
 
 function locationLabel() {
-  if (service.value === 'Event arrangements') return 'Venue or area';
+  if (['Event arrangements', 'Event crew'].includes(service.value)) return 'Venue or area';
   if (!service.value || ['Electrical', 'Plumbing', 'Labour supply only'].includes(service.value)) return 'Service area';
   return 'Pickup area';
 }
@@ -23,6 +24,10 @@ function locationLabel() {
 function updateLocationFields() {
   const label = locationLabel();
   const route = label === 'Pickup area';
+  const isCrew = service.value === 'Event crew';
+  document.querySelector('#crewFields').hidden = !isCrew;
+  form.elements.crewShift.disabled = !isCrew;
+  form.elements.crewSize.disabled = !isCrew;
   destination.hidden = !route;
   form.elements.to.disabled = !route;
   document.querySelector('#areaLabel').textContent = label + ' (optional)';
@@ -50,6 +55,10 @@ form.addEventListener('submit', event => {
   const details = form.elements.details.value.trim();
   if (area) lines.push(locationLabel() + ': ' + area);
   if (!form.elements.to.disabled && to) lines.push('Drop-off area: ' + to);
+  if (service.value === 'Event crew') {
+    lines.push('Crew needed for: ' + form.elements.crewShift.value);
+    if (form.elements.crewSize.value) lines.push('Crew size: ' + form.elements.crewSize.value);
+  }
   if (details) lines.push('Job details: ' + details);
   const url = new URL('https://wa.me/971526585223');
   url.searchParams.set('text', lines.join('\n'));
