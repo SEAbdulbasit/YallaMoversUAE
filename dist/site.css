@@ -68,3 +68,8 @@
 }
 .skip { position: absolute; z-index: 10; top: -6rem; left: 1rem; padding: .7rem 1rem; color: #11283d; background: white; }
 .skip:focus { top: .5rem; }
+@media (max-width: 23rem) {
+  .site-header .site-brand { gap: .4rem; }
+  .site-header .site-brand img { width: 34px; height: 34px; }
+  .site-header .site-menu { padding-inline: .65rem; }
+}
