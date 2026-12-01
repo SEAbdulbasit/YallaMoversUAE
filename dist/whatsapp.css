@@ -1,0 +1,28 @@
+.whatsapp-float {
+  position: fixed;
+  z-index: 4;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  height: 3.25rem;
+  padding: 0 1rem;
+  border: 2px solid white;
+  border-radius: 2rem;
+  background: #097045;
+  color: white;
+  box-shadow: 0 3px 14px #10263d38;
+  font: 700 1rem/1 system-ui, sans-serif;
+  text-decoration: none;
+}
+.whatsapp-float:hover { background: #065435; }
+.whatsapp-float:focus-visible { outline: 3px solid #10263d; outline-offset: 2px; }
+.whatsapp-float img { width: 1.625rem; height: 1.625rem; }
+body > footer { padding-bottom: calc(4.75rem + env(safe-area-inset-bottom)); }
+@media (max-width: 48rem) {
+  .whatsapp-float { width: 3.25rem; padding: 0; }
+  .whatsapp-float span { display: none; }
+}
+@media print { .whatsapp-float { display: none; } }
