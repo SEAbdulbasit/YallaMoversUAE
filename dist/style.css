@@ -87,3 +87,13 @@ form .button { justify-self: start; }
   .fields { grid-auto-flow: row; }
   .service-photo img { aspect-ratio: .95; }
 }
+
+.service-story { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(2rem, 5vw, 5rem); padding-block: clamp(2rem, 4vw, 4rem); border-top: 1px solid var(--line); scroll-margin-top: 1rem; }
+.service-story .story-photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: .45rem; }
+.service-story h2 { font-size: clamp(2rem, 3.4vw, 3.5rem); line-height: 1.08; letter-spacing: -.055em; margin-bottom: .8rem; }
+.service-story :is(p,dd) { color: var(--muted); }
+.service-story .job-list { list-style: none; margin: 1rem 0; padding: 0; }
+.service-story li { padding-block: .6rem; border-bottom: 1px solid var(--line); }
+.service-story h3, .service-story dt { font-size: 1rem; font-weight: 700; }
+.service-story dd { margin: 0 0 .65rem; }
+@media (max-width: 45rem) { .service-story { grid-template-columns: 1fr; gap: 1rem; } .service-story .story-photo img { aspect-ratio: 2 / 1; } }

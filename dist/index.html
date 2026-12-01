@@ -19,7 +19,7 @@
   <header class="site-header">
     <a class="site-brand" href="/" aria-label="Yalla Move home"><img src="/favicon.svg" width="42" height="42" alt=""><span>YALLA <b>MOVE</b><small>Movers &amp; Maintenance</small></span></a>
     <button class="site-menu" type="button" hidden aria-expanded="false" aria-controls="site-nav">Menu <i aria-hidden="true"></i></button>
-    <nav id="site-nav" aria-label="Main navigation"><a href="/transport/">Transport</a><a href="/electrical/">Electrical</a><a href="/plumbing/">Plumbing</a><a href="/events/">Events</a><a class="site-quote" href="#quote">Get a quote</a></nav>
+    <nav id="site-nav" aria-label="Main navigation"><a href="#transport">Transport</a><a href="#electrical">Electrical</a><a href="#plumbing">Plumbing</a><a href="#events">Events</a><a class="site-quote" href="#quote">Get a quote</a></nav>
   </header>
   <main id="top">
     <section class="hero wrap" aria-labelledby="headline">
@@ -38,32 +38,48 @@
     </section>
     <section id="services" class="services wrap" aria-labelledby="services-title">
       <h2 id="services-title">Our services</h2>
-      <div class="service-grid">
-        <article>
-          <a class="service-card" href="/transport/">
-            <div class="service-photo"><img width="1774" height="887" loading="lazy" srcset="/assets/labour-moving-sofa-480.webp 480w, /assets/labour-moving-sofa-960.webp 960w, /assets/labour-moving-sofa.webp 1774w" sizes="(max-width: 720px) 27vw, (max-width: 1024px) 44vw, (min-width: 1565px) 328px, 21vw" src="/assets/labour-moving-sofa.webp" alt=""></div>
-            <div class="card-copy"><h3>Transport</h3><p>Furniture deliveries, home moves and pickup trucks with a driver.</p></div>
-          </a>
-        </article>
-        <article id="maintenance">
-          <a id="maintenance-options" class="service-card" href="/electrical/">
-            <div class="service-photo"><img width="1672" height="941" loading="lazy" srcset="/assets/electrical-service-480.webp 480w, /assets/electrical-service-960.webp 960w, /assets/electrical-service.webp 1672w" sizes="(max-width: 720px) 27vw, (max-width: 1024px) 44vw, (min-width: 1565px) 328px, 21vw" src="/assets/electrical-service.webp" alt=""></div>
-            <div class="card-copy"><h3>Electrical</h3><p>Help with faulty switches, sockets and light fittings.</p></div>
-          </a>
-        </article>
-        <article>
-          <a class="service-card" href="/plumbing/">
-            <div class="service-photo"><img width="1672" height="941" loading="lazy" srcset="/assets/plumbing-service-480.webp 480w, /assets/plumbing-service-960.webp 960w, /assets/plumbing-service.webp 1672w" sizes="(max-width: 720px) 27vw, (max-width: 1024px) 44vw, (min-width: 1565px) 328px, 21vw" src="/assets/plumbing-service.webp" alt=""></div>
-            <div class="card-copy"><h3>Plumbing</h3><p>Repairs for dripping taps, under-sink leaks and bathroom fittings.</p></div>
-          </a>
-        </article>
-        <article>
-          <a class="service-card" href="/events/">
-            <div class="service-photo"><img width="1200" height="800" loading="lazy" srcset="/assets/event-arrangements-480.webp 480w, /assets/event-arrangements.webp 1200w" sizes="(max-width: 720px) 30vw, (max-width: 1024px) 45vw, 23vw" src="/assets/event-arrangements.webp" alt=""></div>
-            <div class="card-copy"><h3>Event arrangements</h3><p>Share your date, venue and guest count to discuss arrangements for your event.</p></div>
-          </a>
-        </article>
-      </div>
+      <section class="service-story" id="transport" aria-labelledby="transport-title">
+        <div class="story-photo"><img width="1774" height="887" loading="lazy" srcset="/assets/labour-moving-sofa-480.webp 480w, /assets/labour-moving-sofa-960.webp 960w, /assets/labour-moving-sofa.webp 1774w" sizes="(max-width: 720px) 91vw, 40vw" src="/assets/labour-moving-sofa.webp" alt=""></div>
+        <div><h2 id="transport-title">Transport &amp; labour</h2><p>Book a pickup with a driver for furniture deliveries, home moves and office relocations. Add loading help or hire a crew for a vehicle you already have.</p>
+          <ul class="job-list"><li><h3>Furniture &amp; appliances</h3><p>Arrange <a href="#quote" data-service="Furniture / single item">single-item delivery</a> for a sofa, an appliance or another bulky purchase.</p></li>
+        <li><h3>Home &amp; office moves</h3><p>Request a <a href="#quote" data-service="Home moving">home moving quote</a> or an <a href="#quote" data-service="Office / commercial move">office moving quote</a>. Mention any stairs or lift restrictions at either address.</p></li>
+        <li><h3>Loading &amp; unloading</h3><p>Ask for a <a href="#quote" data-service="Truck + labour">truck with helpers</a> or <a href="#quote" data-service="Labour supply only">hire a crew</a> to load and unload your own vehicle.</p></li></ul>
+          <div class="actions"><a class="button" href="#quote" data-service="Home moving">Get a moving quote</a></div>
+        </div>
+      </section>
+      <section class="service-story" id="electrical" aria-labelledby="electrical-title">
+        <div class="story-photo"><img width="1672" height="941" loading="lazy" srcset="/assets/electrical-service-480.webp 480w, /assets/electrical-service-960.webp 960w, /assets/electrical-service.webp 1672w" sizes="(max-width: 720px) 91vw, 40vw" src="/assets/electrical-service.webp" alt=""></div>
+        <div><span id="maintenance"></span><span id="maintenance-options"></span><h2 id="electrical-title">Electrical repairs</h2><p>Get help with faulty switches, loose sockets and light fittings in your Dubai home. Share the room and the fitting so the team can plan the visit.</p>
+          <ul class="job-list"><li><h3>Switches &amp; sockets</h3><p>A switch that no longer operates a light, a loose socket or a faceplate that needs replacing.</p></li>
+        <li><h3>Lights &amp; fixtures</h3><p>An existing ceiling or wall light that needs replacing, or a fitting that has stopped working.</p></li>
+        <li><h3>Several small repairs</h3><p>Group the fittings by room and list how many need attention so the team can discuss them in one enquiry.</p></li></ul>
+          <div class="actions"><a class="button" href="#quote" data-service="Electrical">Get an electrical quote</a></div>
+        </div>
+      </section>
+      <section class="service-story" id="plumbing" aria-labelledby="plumbing-title">
+        <div class="story-photo"><img width="1672" height="941" loading="lazy" srcset="/assets/plumbing-service-480.webp 480w, /assets/plumbing-service-960.webp 960w, /assets/plumbing-service.webp 1672w" sizes="(max-width: 720px) 91vw, 40vw" src="/assets/plumbing-service.webp" alt=""></div>
+        <div><h2 id="plumbing-title">Plumbing repairs</h2><p>Arrange a visit for a dripping tap, a leak under the sink or a shower fitting that needs attention in your Dubai home.</p>
+          <ul class="job-list"><li><h3>Kitchen &amp; basin taps</h3><p>Water dripping from the spout or gathering around the base of a kitchen or bathroom tap.</p></li>
+        <li><h3>Under the sink</h3><p>Water collecting in the cupboard beneath a sink or around a visible pipe connection.</p></li>
+        <li><h3>Shower fittings</h3><p>A leaking hose, shower head or connection that needs checking or replacing.</p></li></ul>
+          <div class="actions"><a class="button" href="#quote" data-service="Plumbing">Get a plumbing quote</a></div>
+        </div>
+      </section>
+      <section class="service-story" id="events" aria-labelledby="events-title">
+        <div class="story-photo"><img width="1200" height="800" loading="lazy" srcset="/assets/event-arrangements-480.webp 480w, /assets/event-arrangements.webp 1200w" sizes="(max-width: 720px) 91vw, 40vw" src="/assets/event-arrangements.webp" alt=""></div>
+        <div><h2 id="events-title">Event arrangements</h2><p>Need extra hands at your venue? Book a crew for setup before guests arrive, dismantling after the event, or both shifts. Share your dates and venue so we can confirm availability.</p>
+          <dl>
+          <dt>When</dt>
+          <dd>The date and time the crew can start setting up or dismantling.</dd>
+          <dt>Where</dt>
+          <dd>The venue or area in Dubai, even if it’s still provisional.</dd>
+          <dt>What you need</dt>
+          <dd>The tasks to cover and how many crew members you need, if known.</dd>
+        </dl>
+          <div class="actions"><a class="button" href="#quote" data-service="Event crew">Book an event crew</a>
+          <a class="secondary" href="#quote" data-service="Event arrangements">Other event arrangements</a></div>
+        </div>
+      </section>
     </section>
     <section class="enquiry" id="quote">
       <div class="enquiry-layout wrap">
