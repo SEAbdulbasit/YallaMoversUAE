@@ -2,7 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://yalla-move-uae.pages.dev/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://yalla-move-uae.pages.dev/transport/</loc>
+  </url>
+  <url>
+    <loc>https://yalla-move-uae.pages.dev/electrical/</loc>
+  </url>
+  <url>
+    <loc>https://yalla-move-uae.pages.dev/plumbing/</loc>
   </url>
 </urlset>
